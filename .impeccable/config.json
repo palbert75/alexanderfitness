@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "roboto",
+        "files": [
+          "public/assets/site.css"
+        ],
+        "createdAt": "2026-12-01T19:48:31.499Z",
+        "reason": "Codex: this stylesheet uses a self-hosted Roboto Flex variable subset with Hungarian glyphs, with the display headings deliberately set to 74% width and weight 920. The layout and the accented headline were verified in Chromium at 320–1440px."
+      }
+    ]
+  }
+}
